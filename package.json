@@ -1,0 +1,14 @@
+{
+  "name": "whatsapp-ai-status-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.8",
+    "@google/generative-ai": "^0.21.0",
+    "pino": "^9.4.0",
+    "express": "^4.21.0"
+  }
+}
